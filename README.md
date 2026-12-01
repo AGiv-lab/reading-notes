@@ -145,3 +145,5 @@ Advancing and scaling action through encouraging thought models.
 [reading-31](401/read-31.md)
 
 [reading-32](401/read-32.md)
+
+[reading-35](401/read-35.md)

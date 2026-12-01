@@ -314,3 +314,10 @@ Node.js Events
 - How do custom Hooks simplify working with Context?
 - Can multiple reducers and Context providers be used in the same application?
 - How does Context affect component re-rendering and performance?
+
+## Reading 35 — Graphs
+
+- How do graphs differ from trees?
+- When should I use BFS instead of DFS?
+- How do weighted graphs calculate the shortest path?
+- How can graphs be used with transportation and weather data?
