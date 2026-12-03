@@ -315,9 +315,56 @@ Node.js Events
 - Can multiple reducers and Context providers be used in the same application?
 - How does Context affect component re-rendering and performance?
 
+## Reading 33 — Login and Auth
+
+- How can React Context manage a user's authentication status?
+- How can RBAC control which components a user can access?
+- What is the safest way to store authentication tokens?
+
+## Reading 34 — API Integration
+
+- How can multiple data models share one dynamic API interface?
+- How do access tokens and refresh tokens work together?
+- How can OAuth be integrated into a React application?
+- How can authentication and authorization middleware be tested?
+
 ## Reading 35 — Graphs
 
 - How do graphs differ from trees?
 - When should I use BFS instead of DFS?
 - How do weighted graphs calculate the shortest path?
 - How can graphs be used with transportation and weather data?
+
+## Reading 36 — Application State with Redux
+
+- When should I use Redux instead of Context?
+- How does Redux DevTools help with debugging?
+
+## Reading 37 — Redux: Combined Reducers
+
+- How can multiple reducers respond to the same action?
+- How do immutable updates affect application performance?
+
+## Reading 38 — Redux: Asynchronous Actions
+
+- When should I use Redux Thunk instead of RTK Query?
+- How can I test asynchronous Redux actions?
+
+## Reading 39 — Redux: Additional Topics
+
+- How does Immer manage immutable state updates?
+- When would MobX be a better choice than Redux Toolkit?
+- How does HookState compare to other state-management libraries?
+
+## Reading 41 — React Native
+
+- How can React Native access mobile accessibility features?
+- What are the limitations of Expo Go?
+- How can I integrate sound-reactive visuals and haptic feedback into a mobile application?
+
+## Reading 42 — Ethics
+
+- How can accessibility be incorporated into ethical software development standards?
+- What protections exist for developers who report unethical practices?
+- How can companies evaluate the potential misuse of AI-powered applications?
+- How can ethical reviews become part of the software development lifecycle?
