@@ -10,19 +10,23 @@ Developers can share much of their code between platforms instead of creating co
 
 ### 1. Name three Core Components.
 
-- View: A container used to organize and style components.
-- Text: Displays text on the screen.
-- Image: Displays images.
+- **View:** A container used to organize, position, and style components.
+- **Text:** Displays and styles text on the screen.
+- **Image:** Displays visual content such as photographs, illustrations, logos, and image-based icons from local files or remote URLs.
 
 ### 2. What problem does React Native solve?
 
 React Native allows developers to create mobile applications using React while accessing native platform capabilities.
 
-It is called native because its components are backed by native Android and iOS interface elements.
+It is called native because its components are backed by native Android and iOS interface elements. 
+
+React Native allows developers to integrate mobile-specific capabilities such as cameras, GPS, touch gestures, microphones, haptic feedback, motion sensors, biometric authentication, Bluetooth connectivity, and accessibility features.
+
+Not all devices contain every sensor, and some capabilities require additional libraries, native configuration, or user permissions. 
 
 ### 3. What are the building blocks of a React Native app?
 
-React Native applications use reusable components, props, state, Hooks, native views, and platform APIs.
+React Native applications use reusable components (buttons), jsx, props, state (remembering shopping cart totals), Hooks (useState), native views, and platform APIs.
 
 ### 4. How does React Native compare to a React web app?
 
@@ -42,7 +46,7 @@ The Expo workflow provides tools that manage much of the complexity involved in 
 
 ### 3. What is the difference between React Native and Expo?
 
-React Native is the framework used to build native mobile applications. Expo is a collection of tools and services that simplifies working with React Native.
+React Native is the framework (pre built code) used to build native mobile applications. Expo is a collection of tools and services that simplifies working with React Native.
 
 ## Expo Snack
 
@@ -54,7 +58,7 @@ Expo Snack is a browser-based development environment where developers can write
 
 ### 1. What does eject mean?
 
-Historically, ejecting meant moving from Expo's managed workflow to directly managing native Android and iOS project files.
+Historically, ejecting meant moving from Expo's managed workflow to directly managing native Android and iOS project files. Eject is an older term, it was depreciated in 2022. (npx expo prebuild)
 
 Modern Expo uses tools such as Prebuild and development builds instead of the older eject workflow.
 
